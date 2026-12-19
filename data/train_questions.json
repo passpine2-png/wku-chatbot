@@ -131,5 +131,16 @@
 {"id": "train-130", "category": "unknown", "question": "원광대학교 졸업생은 지금까지 모두 몇 명인가요?"},
 {"id": "train-131", "category": "unknown", "question": "원광대학교 캠퍼스 안 건물은 모두 몇 동인가요?"},
 {"id": "train-132", "category": "unknown", "question": "원광대학교 정보서비스 시스템은 몇 년도에 도입되었나요?"},
-{"id": "train-133", "category": "unknown", "question": "원광대학교 학습 플랫폼 WAFFLE-i는 몇 년도에 시작되었나요?"}
+{"id": "train-133", "category": "unknown", "question": "원광대학교 학습 플랫폼 WAFFLE-i는 몇 년도에 시작되었나요?"},
+{"id": "train-134", "category": "fact", "question": "원광대학교를 대표하는 꽃은 무엇인가요?"},
+{"id": "train-135", "category": "fact", "question": "캠퍼스 상징물 가운데 교화로 지정된 식물의 이름을 알려 주세요."},
+{"id": "train-136", "category": "fact", "question": "원광대학교 공식 상징 꽃의 명칭을 간단히 적어 주세요."},
+{"id": "train-137", "category": "fact", "question": "원광대학교의 모태가 된 옛 교육기관 명칭을 알려 주세요."},
+{"id": "train-138", "category": "fact", "question": "원광대학교 역사에서 가장 처음 세워진 전신 교육기관은 어디인가요?"},
+{"id": "train-139", "category": "fact", "question": "오늘날 원광대학교로 이어진 최초의 교육기관 이름을 적어 주세요."},
+{"id": "train-140", "category": "fact", "question": "원광대학교의 건학 정신이 담긴 교훈 두 가지는 무엇인가요?"},
+{"id": "train-141", "category": "fact", "question": "원광대학교가 지향하는 교훈을 모두 적어 주세요."},
+{"id": "train-142", "category": "composite", "question": "원광대학교의 우편번호와 교훈을 함께 안내해 주세요."},
+{"id": "train-143", "category": "composite", "question": "원광대학교가 위치한 시와 교화 이름을 각각 알려 주세요."}
 ]
+

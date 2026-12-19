@@ -131,5 +131,15 @@
 {"id": "train-130", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
 {"id": "train-131", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
 {"id": "train-132", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
-{"id": "train-133", "expected": [], "sources": [], "abstain": true, "fact_sources": []}
+{"id": "train-133", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-134", "expected": [["백목련"]], "sources": ["wku-symbols"], "abstain": false, "fact_sources": ["wku-symbols"]},
+{"id": "train-135", "expected": [["백목련"]], "sources": ["wku-symbols"], "abstain": false, "fact_sources": ["wku-symbols"]},
+{"id": "train-136", "expected": [["백목련"]], "sources": ["wku-symbols"], "abstain": false, "fact_sources": ["wku-symbols"]},
+{"id": "train-137", "expected": [["유일학림"]], "sources": ["wku-history"], "abstain": false, "fact_sources": ["wku-history"]},
+{"id": "train-138", "expected": [["유일학림"]], "sources": ["wku-history"], "abstain": false, "fact_sources": ["wku-history"]},
+{"id": "train-139", "expected": [["유일학림"]], "sources": ["wku-history"], "abstain": false, "fact_sources": ["wku-history"]},
+{"id": "train-140", "expected": [["지덕겸수"], ["도의실천"]], "sources": ["wku-values"], "abstain": false, "fact_sources": ["wku-values", "wku-values"]},
+{"id": "train-141", "expected": [["지덕겸수"], ["도의실천"]], "sources": ["wku-values"], "abstain": false, "fact_sources": ["wku-values", "wku-values"]},
+{"id": "train-142", "expected": [["54538"], ["지덕겸수"], ["도의실천"]], "sources": ["wku-location", "wku-values"], "abstain": false, "fact_sources": ["wku-location", "wku-values", "wku-values"]},
+{"id": "train-143", "expected": [["익산시", "익산"], ["백목련"]], "sources": ["wku-location", "wku-symbols"], "abstain": false, "fact_sources": ["wku-location", "wku-symbols"]}
 ]
